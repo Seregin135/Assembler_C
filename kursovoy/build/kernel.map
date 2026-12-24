@@ -1,0 +1,60 @@
+     VMA      LMA     Size Align Out     In      Symbol
+       0        0     8000     1 . = 0x8000
+    8000     8000      b9a     4 .text
+    8000     8000       39     1         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\entry.o:(.entry)
+    8000     8000        0     1                 _start
+    8035     8035        0     1                 _start.hang
+    803c     803c      1a6     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\bios.o:(.text)
+    803c     803c       25     1                 bios_putc
+    8061     8061       15     1                 bios_set_text_mode
+    8076     8076        e     1                 bios_getkey
+    8084     8084       7c     1                 bios_get_time
+    8100     8100       a6     1                 bios_get_date
+    81a6     81a6        b     1                 bios_get_conventional_kb
+    81b1     81b1       19     1                 bios_get_ticks
+    81ca     81ca       18     1                 bios_reboot
+    81e4     81e4      24c     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\console.o:(.text)
+    81e4     81e4       1e     1                 con_putc
+    8202     8202       4a     1                 con_puts
+    824c     824c       65     1                 con_put_dec
+    82b1     82b1       74     1                 con_put_dec2
+    8325     8325       51     1                 con_put_hex
+    8376     8376        a     1                 con_clear
+    8380     8380       b0     1                 con_readline
+    8430     8430       7a     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\kernel.o:(.text)
+    8430     8430       7a     1                 kmain
+    84ac     84ac      104     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\kstring.o:(.text)
+    84ac     84ac       20     1                 k_strlen
+    84cc     84cc       40     1                 k_strcmp
+    850c     850c       1d     1                 k_isspace
+    8529     8529       23     1                 k_skip_spaces
+    854c     854c       2d     1                 memset
+    8579     8579       37     1                 memcpy
+    85b0     85b0      5ea     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\shell.o:(.text)
+    85b0     85b0      11e     1                 shell_run
+    86ce     86ce      166     1                 cmd_help
+    8834     8834       a3     1                 cmd_time
+    88d7     88d7       25     1                 cmd_echo
+    88fc     88fc       a3     1                 cmd_date
+    899f     899f        a     1                 cmd_clear
+    89a9     89a9      109     1                 cmd_mem
+    8ab2     8ab2       ce     1                 cmd_uptime
+    8b80     8b80       1a     1                 cmd_reboot
+    8b9c     8b9c      4d8     4 .rodata
+    8b9c     8b9c      457     1         <internal>:(.rodata.str1.1)
+    8ff4     8ff4       80     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\shell.o:(.rodata)
+    8ff4     8ff4       80     1                 commands
+    9074     9074        8     4 .bss
+    9074     9074        0     1         __bss_start = .
+    9074     9074        8     4         C:\Users\lk\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\5519ffc0-6be2-4346-8669-dd22fa017aab\bb8fa076-6f15-423e-b91d-479dccc82757\scratch-2026-12-17-9fe345\kursovoy\build\shell.o:(.bss)
+    9074     9074        4     1                 g_boot_drive
+    9078     9078        4     1                 g_boot_ticks
+    907c     907c        0     1         __bss_end = .
+    907c     907c        0     1 __kernel_end = .
+    907c     907c        0     1 
+       0        0      2f0     4 .symtab
+       0        0      2f0     4         <internal>:(.symtab)
+       0        0       2e     1 .shstrtab
+       0        0       2e     1         <internal>:(.shstrtab)
+       0        0      202     1 .strtab
+       0        0      202     1         <internal>:(.strtab)
